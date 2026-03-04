@@ -1,6 +1,6 @@
 const path = require('path');
 const fs = require('fs');
-const registry = require('../config/template_registry.json');
+const registry = require('../configs/template_registry.json');
 
 /**
  * Get template path and info based on application type
